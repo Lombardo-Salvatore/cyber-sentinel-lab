@@ -15,13 +15,10 @@ CyberSentinel/
 │
 ├── academy/
 ├── docs/
-├── labs/
-├── compose/
 ├── scripts/
 ├── templates/
 │
 ├── README.md
-├── ROADMAP.md
 └── PROJECT_STRUCTURE.md
 ```
 
